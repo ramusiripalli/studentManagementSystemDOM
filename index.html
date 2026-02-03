@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>New Employee</title>
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+  <div class="container">
+
+    <h2>New Employees</h2>
+
+    <div class="form">
+      <input id="name" type="text" placeholder="Enter Name" />
+      <input id="profession" type="text" placeholder="Enter Profession" />
+      <input id="age" type="number" placeholder="Enter Age" /><br /><br/>
+      <button type="button" onclick="addEmployee()">Add User</button>
+    </div>
+
+    <p id="message"></p>
+
+    <h3>Added Employees</h3>
+    <p id="count">You have 0 Employees.</p>
+
+    <div id="employees"></div>
+  </div>
+  <script src="script.js"></script>
+
+
+</body>
+</html>

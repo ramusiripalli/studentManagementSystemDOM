@@ -1,0 +1,76 @@
+body {
+  background: #000;
+  color: white;
+  font-family: Arial, sans-serif;
+  padding: 20px;
+  height:80vh;
+  border-radius: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.container{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  border:1PX SOLID rgb(252, 0, 252);
+  box-shadow: 10px 10px 15px rgb(252, 0, 252,0.5);
+  width: 50%;
+  padding: 50px;
+}
+
+
+.form input {
+  margin-right: 10px;
+  padding: 12px;
+  border-radius: 10px;
+  width:20vh
+}
+
+button {
+  padding: 10px 20px;
+  cursor: pointer;
+  border-radius: 10px;
+  background-color: rgb(215, 141, 22);
+  transition: background-color 2s ease, color 2s ease;
+}
+
+
+button:hover{
+  background-color: rgb(8, 0, 236);
+  color:rgb(252, 252, 252);
+}
+
+#message {
+  margin: 30px 0px;
+  font-weight: bold;
+}
+
+.error {
+  color: red;
+}
+
+.success {
+  color: rgb(3, 255, 3);
+}
+
+.employee {
+  border: 1px solid white;
+  padding: 8px;
+  margin: 8px 0;
+  display: flex;
+  justify-content: space-between;
+  width: 100%;
+  color:aquamarine;
+}
+#deleteBtn{
+  background-color: rgb(255, 37, 3);
+  color: rgb(0, 0, 0);
+  padding: 10px 25px;
+  transition: background-color 1s ease-in;
+}
+
+#deleteBtn:hover{
+  background-color: rgb(26, 255, 0);
+}
